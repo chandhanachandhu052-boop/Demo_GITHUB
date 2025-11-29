@@ -1,1 +1,1 @@
-pythonnn code
+print("hi")
